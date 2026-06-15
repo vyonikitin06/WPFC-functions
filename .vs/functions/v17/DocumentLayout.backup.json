@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\triangles\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|solutionrelative:databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\triangles\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\triangles\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|solutionrelative:relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\triangles\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|functions.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\triangles\\graphdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|functions.csproj|solutionrelative:graphdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\triangles\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|solutionrelative:mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\triangles\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\triangles\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\triangles\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C0A33437-01A8-4FE7-8785-10DA7325C011}|Triangles.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "DatabaseService.cs",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\DatabaseService.cs*",
+              "RelativeToolTip": "DatabaseService.cs*",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T05:15:16.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GraphData.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\GraphData.cs",
+              "RelativeDocumentMoniker": "GraphData.cs",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\GraphData.cs",
+              "RelativeToolTip": "GraphData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T06:18:59.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "MainViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\MainViewModel.cs",
+              "RelativeToolTip": "MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T05:17:57.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\MainWindow.xaml*",
+              "RelativeToolTip": "MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-15T04:41:16.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T04:41:12.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "RelayCommand.cs",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\RelayCommand.cs",
+              "RelativeToolTip": "RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T05:16:58.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T05:21:19.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T05:26:19.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Triangles\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-15T05:21:08.546Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
